@@ -8,6 +8,13 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## [0.9.0](https://github.com/GoogleCloudPlatform/terraform-google-backup-dr/compare/v0.8.0...v0.9.0) (2026-12-09)
+
+
+### Features
+
+* Dec-26-DU image update ([#110](https://github.com/GoogleCloudPlatform/terraform-google-backup-dr/issues/110)) ([27221dc](https://github.com/GoogleCloudPlatform/terraform-google-backup-dr/commit/27221dcdc4e21a40d460feeab7e3a28d6bdb54fb))
+
 ## [0.8.0](https://github.com/GoogleCloudPlatform/terraform-google-backup-dr/compare/v0.7.0...v0.8.0) (2026-11-16)
 
 
